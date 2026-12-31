@@ -4,7 +4,9 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Rates from "./pages/Rates";
+import SellScrap from "./pages/SellScrap";
 import Centers from "./pages/Centers";
+import Leaderboard from "./pages/Leaderboard";
 import Guide from "./pages/Guide";
 import Contact from "./pages/Contact";
 import Login from "./pages/Login";
@@ -24,7 +26,9 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/rates" element={<Rates />} />
+            <Route path="/sell" element={<SellScrap />} />
             <Route path="/centers" element={<Centers />} />
+            <Route path="/leaderboard" element={<Leaderboard />} />
             <Route path="/guide" element={<Guide />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/login" element={<Login />} />

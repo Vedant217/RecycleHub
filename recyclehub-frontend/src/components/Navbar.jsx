@@ -31,10 +31,22 @@ const Navbar = () => {
             {lang === "en" ? "Scrap Rates" : "कचरा दर"}
           </NavLink>
           <NavLink
+            to="/sell"
+            className={({ isActive }) => (isActive ? "active" : "")}
+          >
+            {lang === "en" ? "Sell Scrap" : "कचरा विका"}
+          </NavLink>
+          <NavLink
             to="/centers"
             className={({ isActive }) => (isActive ? "active" : "")}
           >
             {lang === "en" ? "Centers" : "सेंटर्स"}
+          </NavLink>
+          <NavLink
+            to="/leaderboard"
+            className={({ isActive }) => (isActive ? "active" : "")}
+          >
+            {lang === "en" ? "Leaderboard" : "लीडरबोर्ड"}
           </NavLink>
           <NavLink
             to="/guide"
