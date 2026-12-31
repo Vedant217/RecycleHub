@@ -1,0 +1,17 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: "#16A34A",   // Emerald Green
+        secondary: "#059669", // Deep Teal Green
+        accent: "#F59E0B",    // Amber Gold (Rewards)
+      },
+    },
+  },
+  plugins: [],
+}
